@@ -1,0 +1,141 @@
+---
+title: Getting Started with Pupil Benefits Plan
+description: Set up your school district account and access the online claims portal to begin managing student accident insurance efficiently.
+---
+
+## Prerequisites
+
+<Callout kind="info" title="Before You Begin">
+Ensure you meet these requirements:
+- You represent a New York State public school district affiliated with the New York State Public High School Athletic Association.
+- Gather your district's official contact information, including administrator email and phone number.
+- Have enrollment confirmation from Pupil Benefits Plan if your district is already participating.
+</Callout>
+
+Review our [school districts list](https://pupilbenefits.com/school-districts/) to confirm coverage.
+
+## Create Your School District Account
+
+Follow these steps to set up your account quickly.
+
+<Steps>
+  <Step title="Visit the Enrollment Portal" icon="globe">
+    Navigate to the Pupil Benefits Plan enrollment portal at `https://portal.pupilbenefits.com/enroll`.
+
+    Fill out the district information form with your school details, such as Webster Central School District or Poughkeepsie City School District.
+  </Step>
+
+  <Step title="Submit Enrollment Request" icon="send">
+    Provide required details:
+
+    | Field          | Example Value                  | Required |
+    |----------------|--------------------------------|----------|
+    | District Name  | Webster NY Schools             | Yes     |
+    | Admin Email    | admin@webster.k12.ny.us        | Yes     |
+    | Phone Number   | (585) 123-4567                 | Yes     |
+    | Enrollment Year| 2024-2025                      | Yes     |
+
+    Click **Submit** to send your request. You receive an approval email within 24 hours.
+  </Step>
+
+  <Step title="Verify Your Email" icon="mail">
+    Check your inbox for the verification link from `no-reply@pupilbenefits.com`. Click it to activate your account.
+  </Step>
+</Steps>
+
+## Log In to the Online Claims Portal
+
+Once approved, access the portal from any modern browser.
+
+<Tabs>
+  <Tab title="First Time Login" icon="log-in">
+    Go to `https://claims.pupilbenefits.com`.
+
+    Enter your district email and temporary password from the approval email.
+
+    ```
+
+    Username: admin@your-district.ny.us
+    Password: your-temp-password-123
+    ```
+
+    Change your password immediately on first login.
+  </Tab>
+
+  <Tab title="Two-Factor Authentication" icon="shield">
+    Enable 2FA for security:
+
+    1. In portal settings, select **Security**.
+    2. Scan the QR code with your authenticator app.
+    3. Enter the 6-digit code to confirm.
+  </Tab>
+</Tabs>
+
+<Callout kind="tip">
+Save your new credentials securely. Use a password manager for districts with multiple administrators.
+</Callout>
+
+## Complete Initial Organization Setup
+
+After login, configure your district profile.
+
+<Steps>
+  <Step title="Add Staff Members" icon="users">
+    Navigate to **Organization > Staff**.
+
+    Invite teachers and admins by email. They receive setup links similar to your enrollment email.
+  </Step>
+
+  <Step title="Upload District Details" icon="upload">
+    Add student coverage plans and athletic schedules.
+
+    Example JSON configuration for import (if supported):
+
+    ```json
+    {
+      "district": "Greece Central School District",
+      "coverage": {
+        "athletic": "Full season",
+        "accident": "24/7"
+      },
+      "contacts": [
+        "athletic-director@greece.k12.ny.us",
+        "nurse@greece.k12.ny.us"
+      ]
+    }
+    ```
+  </Step>
+
+  <Step title="Test Claim Submission" icon="check-circle">
+    Submit a test claim for a fictional incident to verify workflow.
+
+    Use sample data:
+    - Student: John Doe, Grade 10
+    - Incident: Sprained ankle during soccer practice
+    - Date: 2024-10-01
+  </Step>
+</Steps>
+
+## Next Steps
+
+<Columns cols={3}>
+  <Card title="Submit Claims" icon="file-text" href="#submit-claims">
+    Learn how to file real student accident claims efficiently.
+  </Card>
+
+  <Card title="Manage Coverage" icon="shield" href="/introduction">
+    Explore enrollment options and plan details.
+  </Card>
+
+  <Card title="Contact Support" icon="help-circle" href="https://pupilbenefits.com/contact/" target="_blank">
+    Get help from our in-house team.
+  </Card>
+</Columns>
+
+<Expandable title="Troubleshooting Common Issues" default-open="false">
+- **Forgot Password?** Use the **Forgot Password** link on the login page.
+- **Portal Not Loading?** Clear browser cache or try incognito mode.
+- **Approval Delayed?** Contact support@pupilbenefits.com with your district name.
+</Expandable>
+
+You now have full access to manage student accident insurance. Start by reviewing active enrollments in the dashboard.

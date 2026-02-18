@@ -1,0 +1,87 @@
+---
+title: Changelog
+description: Track the latest updates and improvements to the Pupil Benefits Plan platform and documentation.
+---
+
+## Recent Updates
+
+<Callout kind="info">
+Stay informed about platform enhancements, new claims processing features, and documentation improvements. Check this page regularly for the latest changes.
+</Callout>
+
+<Update label="2024-10-15" description="v2.1.0" tags={["feature", "improvement"]}>
+## New Features
+
+- Enhanced claims portal with real-time status tracking for school administrators.
+- Added bulk upload for student enrollment data, supporting CSV and Excel formats.
+
+## Improvements
+
+- Faster claims processing with automated eligibility checks for NY school districts.
+- Updated documentation with new guides for integrating with school management systems.
+
+## Bug Fixes
+
+- Resolved issues with multi-district claim submissions.
+</Update>
+
+<Update label="2024-09-20" description="v2.0.0" tags={["feature", "breaking"]}>
+## New Features
+
+- Introduced mobile-responsive dashboard for on-the-go access to accident reports.
+- API endpoints for programmatic claims submission (`/api/v2/claims`).
+
+## Breaking Changes
+
+- Updated authentication to require JWT tokens instead of API keys. Migrate using the new `{auth.example.com/token}` endpoint.
+
+## Documentation Updates
+
+- Comprehensive API reference added with `ParamField` examples for all endpoints.
+</Update>
+
+<Update label="2024-08-10" description="v1.9.0" tags={["bugfix", "improvement"]}>
+## Improvements
+
+- Optimized search functionality in the school districts directory (now covering 340+ NY districts).
+- Better error handling in the online claims portal.
+
+## Bug Fixes
+
+- Fixed PDF generation for claim forms on certain browsers.
+- Corrected enrollment sync delays for high-volume districts.
+</Update>
+
+## Upcoming Changes
+
+<Columns cols={3}>
+  <Card title="v2.2.0 Preview" icon="zap" href="#">
+    AI-powered claims triage and predictive analytics for accident trends.
+  </Card>
+  <Card title="Docs Refresh" icon="book-open" href="#">
+    Interactive tutorials and video guides for claims submission.
+  </Card>
+  <Card title="School Integrations" icon="settings" href="#">
+    New connectors for popular NY school admin software.
+  </Card>
+</Columns>
+
+## How to Stay Updated
+
+Follow these steps to ensure you never miss an update:
+
+<Steps>
+  <Step title="Subscribe to Notifications" icon="bell">
+    Enable email alerts in your account settings at `https://dashboard.pupilbenefits.com/notifications`.
+  </Step>
+  <Step title="Check Release Notes" icon="file-text">
+    Review detailed notes in the changelog and linked API docs.
+  </Step>
+  <Step title="Provide Feedback" icon="message-circle">
+    Submit suggestions via the feedback form at `https://pupilbenefits.com/feedback`.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+For custom integrations or enterprise features, contact support@pupilbenefits.com. Upcoming releases focus on deeper NY school district coverage and streamlined claims workflows.
+</Callout>
